@@ -1,0 +1,22 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.logs/
+.ipynb_checkpoints/
+
+# Generated vector database files
+data/chroma/
+chroma_db/
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
+explenation.md
+testing.ipynb

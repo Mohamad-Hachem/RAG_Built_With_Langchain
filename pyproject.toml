@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eleven-madison-park-rag"
+version = "0.1.0"
+description = "An object-oriented LangChain RAG app over Eleven Madison Park website data."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "chromadb",
+    "gradio",
+    "langchain",
+    "langchain-chroma",
+    "langchain-community",
+    "langchain-core",
+    "langchain-openai",
+    "langchain-text-splitters",
+    "python-dotenv",
+]
+
+[project.scripts]
+rag-elevenmadison = "rag_app.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
